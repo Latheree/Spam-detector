@@ -1,3 +1,3 @@
 # Spam-detector
 
-Arranging 
+This was an Spam detector.
